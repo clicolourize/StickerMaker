@@ -1,0 +1,21 @@
+# Secrets
+config.json
+.env
+
+# Generated stickers
+stickers/
+ai_*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
